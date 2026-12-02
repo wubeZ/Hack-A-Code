@@ -1,0 +1,4 @@
+# Pages and styles exported by WYSIWYG Web Builder 16
+frontend/site/** linguist-generated
+# Web Builder project files (templates, PHP plugins), not used by the app
+frontend/system/** linguist-vendored
