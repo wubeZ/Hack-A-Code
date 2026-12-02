@@ -1,5 +1,4 @@
 const { app, BrowserWindow } = require('electron')
-const sqlite3 = require('sqlite3').verbose();
 
 const createWindow = () => {
   const win = new BrowserWindow({
