@@ -2,7 +2,7 @@
 
 A desktop app for learning data structures and algorithms without an internet connection. It has a learning path, a problem list, and a local judge that runs Python solutions against test cases.
 
-Students in places with unreliable internet often can't use online coding platforms. Hack-A-Code puts the lessons and practice problems on the student's own computer, so they can study and check their answers offline. A three-person team built it at a hackathon in April 2023. It is a working prototype, not a finished product.
+Students in places with unreliable internet often can't use online coding platforms. Hack-A-Code puts the lessons and practice problems on the student's own computer, so they can study and check their answers offline. A four-person team built it at a hackathon in April 2023, where it took 3rd place out of 52 teams and won a 400 USD prize. It is a working prototype, not a finished product.
 
 ![Hack-A-Code dashboard](docs/screenshots/dashboard.png)
 
@@ -70,7 +70,9 @@ This is the code as the team left it after the hackathon. These parts are unfini
 
 ## Team
 
-- [Wubshet Zeleke](https://github.com/wubeZ): backend API and database
+Four people built Hack-A-Code. Three of them committed to this repository.
+
+- [Wubshet Zeleke](https://github.com/wubeZ): team captain, backend API and database
 - [Amanuel Alemayehu](https://github.com/amanz55): judge
 - [matiows](https://github.com/matiows): desktop app and pages
 
